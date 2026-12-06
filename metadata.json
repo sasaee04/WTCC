@@ -1,0 +1,8 @@
+{
+  "name": "WTC Nexus — Global Trade Intelligence Platform",
+  "description": "Enterprise AI-powered global trade intelligence, complementarity matching, relationship graph, and opportunity execution platform for WTC Barcelona and the WTCA network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
